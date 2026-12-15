@@ -19,7 +19,7 @@ jobs:
       - name: generate pacman contribution graph
         uses: abozanona/pacman-contribution-graph@main
         with:
-          github_user_name: {{username}}
+          github_user_name: janedoe
           theme: github
           output: dist/pacman-contribution-graph.svg
 
