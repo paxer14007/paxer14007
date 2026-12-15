@@ -1,21 +1,21 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/{{username}}/{{username}}/output/pacman-contribution-graph.svg" alt="pacman contribution graph" width="100%" />
+  <img src="https://raw.githubusercontent.com/janedoe/janedoe/output/pacman-contribution-graph.svg" alt="pacman contribution graph" width="100%" />
 </p>
 
 <p align="center">
-  <strong>{{name}}</strong> · <em>{{tagline}}</em>
+  <strong>Jane Doe</strong> · <em>arcade-grade frontend</em>
 </p>
 
 <p align="center">
-  <code>HIGH SCORE · {{commit_count}}</code> ·
-  <code>STREAK · {{streak_days}}d</code> ·
-  <code>STAGE · {{current_stage}}</code>
+  <code>HIGH SCORE · 1842</code> ·
+  <code>STREAK · 47d</code> ·
+  <code>STAGE · senior eng @ acme</code>
 </p>
 
 ---
 
 ### currently
 
-{{currently_paragraph}}
+Building...
 
-[{{website}}]({{website_url}}) · [@{{twitter}}](https://twitter.com/{{twitter}})
+[jane.dev](https://jane.dev) · [@janedoe](https://twitter.com/janedoe)
