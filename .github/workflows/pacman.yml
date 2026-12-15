@@ -1,34 +1,22 @@
 
-name: Generate Pac-Man
+<p align="center">
+  <img src="https://raw.githubusercontent.com/paxer14007/paxer14007/output/pacman-contribution-graph.svg" alt="Paxer Pac-Man contribution graph" width="100%" />
+</p>
 
-on:
-  schedule:
-    - cron: "47 7 * * *"
-  workflow_dispatch:
-  push:
-    branches:
-      - main
+<p align="center">
+  <strong>PAXER</strong> · <em>Cyberpunk Developer</em>
+</p>
 
-jobs:
-  generate:
-    permissions:
-      contents: write
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v5
+<p align="center">
+  <code>BUILD · BREAK · LEARN</code> ·
+  <code>C++ & GRAPHICS PROGRAMMING</code> ·
+  <code>ARCH LINUX</code>
+</p>
 
-      - name: generate pacman contribution graph
-        uses: abozanona/pacman-contribution-graph@main
-        with:
-          github_user_name: paxer14007
-          games: 'pacman,breakout'
-          player_style: opportunistic
-          hide_month_labels: 'false'
+---
 
-      - name: push to output branch
-        uses: crazy-max/ghaction-github-pages@v5
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+### currently
+
+Building graphics projects, exploring game development and low-level programming.
+
+[@paxer14007](https://github.com/paxer14007)
