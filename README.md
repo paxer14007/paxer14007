@@ -1,4 +1,3 @@
-
 <p align="center">
   <img src="https://raw.githubusercontent.com/paxer14007/paxer14007/output/pacman-contribution-graph.svg" alt="pacman contribution graph" width="100%" />
 </p>
@@ -8,9 +7,9 @@
 </p>
 
 <p align="center">
-  <code>BUILD · BREAK · LEARN</code> ·
-  <code>STAGE · C++ & GRAPHICS PROGRAMMING</code> ·
-  <code>ARCH LINUX</code>
+  <code>HIGH SCORE · —</code> ·
+  <code>STREAK · —</code> ·
+  <code>STAGE · C++ &amp; Graphics Programming</code>
 </p>
 
 ---
